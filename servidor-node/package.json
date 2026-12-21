@@ -1,0 +1,24 @@
+{
+  "name": "nomifacil-servidor",
+  "version": "1.0.0",
+  "description": "Servidor Node.js de NomiFácil - módulo de gestión de empleados",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": [
+    "nomifacil",
+    "nomina",
+    "sena",
+    "adso"
+  ],
+  "author": "Fausto Rodrigo López Oviedo",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0"
+  }
+}

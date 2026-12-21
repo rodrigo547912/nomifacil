@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NomiFácil - Gestión de Empleados</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="encabezado">
+        <h1>NomiFácil</h1>
+        <p>Gestión de empleados</p>
+    </header>
+
+    <section class="formulario-seccion">
+        <h2 id="titulo-formulario">Registrar empleado</h2>
+        <form id="formulario-empleado" novalidate>
+            <input type="hidden" id="input-id">
+
+            <div class="campo">
+                <label for="input-documento">Documento</label>
+                <input type="text" id="input-documento" name="documento" inputmode="numeric" placeholder="1085123456">
+                <span class="error" id="error-documento"></span>
+            </div>
+
+            <div class="fila">
+                <div class="campo">
+                    <label for="input-nombres">Nombres</label>
+                    <input type="text" id="input-nombres" name="nombres" placeholder="Fausto Rodrigo">
+                    <span class="error" id="error-nombres"></span>
+                </div>
+                <div class="campo">
+                    <label for="input-apellidos">Apellidos</label>
+                    <input type="text" id="input-apellidos" name="apellidos" placeholder="López Oviedo">
+                    <span class="error" id="error-apellidos"></span>
+                </div>
+            </div>
+
+            <div class="campo">
+                <label for="input-fecha">Fecha de nacimiento</label>
+                <input type="date" id="input-fecha" name="fechaNacimiento">
+                <span class="error" id="error-fechaNacimiento"></span>
+            </div>
+
+            <div class="botones">
+                <button type="submit" id="btn-guardar">Registrar empleado</button>
+                <button type="button" id="btn-cancelar" class="secundario" hidden>Cancelar edición</button>
+            </div>
+            <p id="mensaje" class="mensaje" role="status"></p>
+        </form>
+    </section>
+
+    <section class="lista-seccion">
+        <h2>Empleados registrados</h2>
+        <div class="tabla-contenedor">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Documento</th>
+                        <th>Nombres</th>
+                        <th>Apellidos</th>
+                        <th>Nacimiento</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla-empleados"></tbody>
+            </table>
+        </div>
+        <p id="lista-vacia" class="vacio" hidden>No hay empleados registrados.</p>
+    </section>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
