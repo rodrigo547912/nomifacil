@@ -1,12 +1,16 @@
 # NomiFácil – Módulo de gestión de empleados
 
-**Evidencia:** GA7-220501096-AA2-EV01. Codificación de módulos del software
+**Evidencias:**
+- GA7-220501096-AA2-EV01. Codificación de módulos del software (Java con JDBC y Node.js)
+- GA7-220501096-AA2-EV02. Módulos de software codificados y probados (web con Servlets y JSP)
+
 **Aprendiz:** Fausto Rodrigo López Oviedo, Tecnología en Análisis y Desarrollo de Software (ADSO), SENA, ficha 3186703
 **Instructor:** Alexander Atehortúa Carvajal
 **Repositorio:** https://github.com/rodrigo547912/nomifacil
 
 NomiFácil es una aplicación para consultar la nómina. Su arquitectura tiene tres partes: la app Android en Java (cliente), un servidor en Node.js y la base de datos MySQL/MariaDB de XAMPP.
 En esta evidencia codifiqué el módulo de **empleados**, con insertar, consultar, actualizar y eliminar (CRUD), sobre la tabla `empleados` de la base `nomifacil`.
+En la EV02 llevé el mismo módulo a la web con **Servlets y JSP**, en la carpeta `modulo-empleados-web`.
 
 ## Estructura
 
@@ -27,6 +31,7 @@ nomifacil/
 │       │   ├── servicio/EmpleadoServicio.java (validaciones)
 │       │   └── vista/MenuEmpleados.java (menú de consola)
 │       └── resources/db.properties      (datos de conexión)
+├── modulo-empleados-web/                (módulo web con Servlets y JSP, EV02)
 └── servidor-node/                       (servidor Node.js + Express)
     ├── app.js
     ├── package.json
@@ -91,3 +96,12 @@ Abrir http://localhost:3000.
 | POST | `/api/empleados` | Insertar |
 | PUT | `/api/empleados/:id` | Actualizar |
 | DELETE | `/api/empleados/:id` | Eliminar |
+
+## Cómo ejecutar el módulo web (Servlets y JSP)
+
+```bash
+cd modulo-empleados-web
+mvn jetty:run
+```
+
+Abrir http://localhost:8080/nomifacil. El detalle está en `modulo-empleados-web/README.md`.
