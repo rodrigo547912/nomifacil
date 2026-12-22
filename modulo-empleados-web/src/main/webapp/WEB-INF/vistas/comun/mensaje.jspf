@@ -1,0 +1,10 @@
+<%-- Muestra el mensaje de éxito o de error que envía el servlet --%>
+<%@ page pageEncoding="UTF-8" %>
+<%
+    Object textoMensaje = request.getAttribute("mensaje");
+    if (textoMensaje != null) {
+%>
+    <p class="mensaje ${tipoMensaje}" role="status"><%= HtmlUtil.escapar(textoMensaje) %></p>
+<%
+    }
+%>

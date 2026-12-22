@@ -1,0 +1,20 @@
+<%-- Encabezado común de NomiFácil. Se incluye con la directiva include en cada vista. --%>
+<%@ page pageEncoding="UTF-8" %>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NomiFácil - Gestión de Empleados</title>
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/css/estilos.css">
+</head>
+<body>
+    <header class="encabezado">
+        <h1>NomiFácil</h1>
+        <p>Gestión de empleados &middot; Servlets y JSP</p>
+    </header>
+    <nav class="menu">
+        <a href="${pageContext.request.contextPath}/empleados">Empleados</a>
+        <a href="${pageContext.request.contextPath}/empleados?accion=nuevo">Registrar empleado</a>
+    </nav>
+    <main>

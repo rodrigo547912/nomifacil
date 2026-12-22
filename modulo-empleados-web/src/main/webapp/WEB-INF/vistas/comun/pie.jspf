@@ -1,0 +1,8 @@
+<%-- Pie de página común. Usa una expresión JSP para mostrar el año actual. --%>
+<%@ page pageEncoding="UTF-8" %>
+    </main>
+    <footer class="pie">
+        NomiFácil &copy; <%= java.time.Year.now() %> &middot; Fausto Rodrigo López Oviedo &middot; ADSO SENA, ficha 3186703
+    </footer>
+</body>
+</html>
