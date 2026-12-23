@@ -3,6 +3,7 @@
 **Evidencias:**
 - GA7-220501096-AA2-EV01. Codificación de módulos del software (Java con JDBC y Node.js)
 - GA7-220501096-AA2-EV02. Módulos de software codificados y probados (web con Servlets y JSP)
+- GA7-220501096-AA3-EV01. Codificación de módulos stand-alone, web y móvil (app Android de consulta de nómina)
 
 **Aprendiz:** Fausto Rodrigo López Oviedo, Tecnología en Análisis y Desarrollo de Software (ADSO), SENA, ficha 3186703
 **Instructor:** Alexander Atehortúa Carvajal
@@ -11,14 +12,17 @@
 NomiFácil es una aplicación para consultar la nómina. Su arquitectura tiene tres partes: la app Android en Java (cliente), un servidor en Node.js y la base de datos MySQL/MariaDB de XAMPP.
 En esta evidencia codifiqué el módulo de **empleados**, con insertar, consultar, actualizar y eliminar (CRUD), sobre la tabla `empleados` de la base `nomifacil`.
 En la EV02 llevé el mismo módulo a la web con **Servlets y JSP**, en la carpeta `modulo-empleados-web`.
+En la AA3-EV01 hice la **app Android** de consulta de nómina (carpeta `app-android`), conectada al servidor Node.js con inicio de sesión.
 
 ## Estructura
 
 ```
 nomifacil/
+├── app-android/                         (app Android de consulta de nómina, AA3-EV01)
 ├── base-datos/
 │   ├── NomiFacil.sql                    (script de la base de datos, ya estaba en el repositorio)
-│   └── datos_prueba_empleados.sql       (3 empleados de prueba)
+│   ├── datos_prueba_empleados.sql       (3 empleados de prueba)
+│   └── datos_prueba_nomina.sql          (usuarios, períodos y nóminas de prueba)
 ├── modulo-empleados-java/               (módulo en Java con JDBC)
 │   ├── pom.xml
 │   └── src/main/
@@ -91,6 +95,9 @@ Abrir http://localhost:3000.
 
 | Método | Ruta | Operación |
 |---|---|---|
+| POST | `/api/auth/login` | Iniciar sesión (app Android) |
+| GET | `/api/nominas` | Mis nóminas (requiere token) |
+| GET | `/api/nominas/:id` | Detalle de una nómina (requiere token) |
 | GET | `/api/empleados` | Consultar todos |
 | GET | `/api/empleados/:id` | Consultar uno |
 | POST | `/api/empleados` | Insertar |
@@ -105,3 +112,7 @@ mvn jetty:run
 ```
 
 Abrir http://localhost:8080/nomifacil. El detalle está en `modulo-empleados-web/README.md`.
+
+## Cómo ejecutar la app Android
+
+Ver `app-android/README.md`.

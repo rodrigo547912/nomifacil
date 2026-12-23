@@ -3,3 +3,10 @@ node_modules/
 target/
 *.class
 .vscode/
+
+# Android Studio
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
