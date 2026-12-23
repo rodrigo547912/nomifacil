@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Colores de identidad de NomiFácil: azul, verde y amarillo -->
+<resources>
+    <color name="azul_primario">#1565C0</color>
+    <color name="azul_oscuro">#0D47A1</color>
+    <color name="verde_exito">#2E7D32</color>
+    <color name="amarillo_acento">#F9A825</color>
+    <color name="rojo_error">#C62828</color>
+    <color name="fondo">#EEF2F5</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="texto_principal">#212121</color>
+    <color name="texto_secundario">#616161</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

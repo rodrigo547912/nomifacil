@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tema de la app basado en Material Design 3 con los colores de NomiFácil -->
+<resources>
+    <style name="Base.Theme.NomiFacil" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/azul_primario</item>
+        <item name="colorOnPrimary">@color/blanco</item>
+        <item name="colorSecondary">@color/verde_exito</item>
+        <item name="colorTertiary">@color/amarillo_acento</item>
+        <item name="colorError">@color/rojo_error</item>
+        <item name="android:colorBackground">@color/fondo</item>
+    </style>
+
+    <style name="Theme.NomiFacil" parent="Base.Theme.NomiFacil" />
+</resources>
