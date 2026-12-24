@@ -50,24 +50,27 @@
             </LinearLayout>
         </LinearLayout>
 
-        <!-- Campo de correo -->
+        <!-- Campo de correo: máximo 100 caracteres, con contador visible -->
         <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/capa_correo"
             style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            android:hint="@string/login_correo">
+            android:hint="@string/login_correo"
+            app:counterEnabled="true"
+            app:counterMaxLength="100">
 
             <com.google.android.material.textfield.TextInputEditText
                 android:id="@+id/campo_correo"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:autofillHints="emailAddress"
-                android:inputType="textEmailAddress" />
+                android:inputType="textEmailAddress"
+                android:maxLength="100" />
         </com.google.android.material.textfield.TextInputLayout>
 
-        <!-- Campo de contraseña con botón para mostrarla u ocultarla -->
+        <!-- Campo de contraseña: máximo 50 caracteres, con botón para mostrarla u ocultarla -->
         <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/capa_contrasena"
             style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
@@ -83,7 +86,8 @@
                 android:layout_height="wrap_content"
                 android:autofillHints="password"
                 android:imeOptions="actionDone"
-                android:inputType="textPassword" />
+                android:inputType="textPassword"
+                android:maxLength="50" />
         </com.google.android.material.textfield.TextInputLayout>
 
         <com.google.android.material.button.MaterialButton

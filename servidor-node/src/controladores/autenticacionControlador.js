@@ -7,6 +7,8 @@ const usuarioModelo = require('../modelos/usuarioModelo');
 const DURACION_TOKEN = '8h';
 const PATRON_CORREO = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const MENSAJE_CREDENCIALES = 'Correo o contraseña incorrectos';
+const LONGITUD_MAXIMA_CORREO = 100;      // Igual al límite del campo en la app
+const LONGITUD_MAXIMA_CONTRASENA = 50;
 
 async function iniciarSesion(req, res) {
     const correo = String(req.body.correo || '').trim().toLowerCase();
@@ -14,6 +16,10 @@ async function iniciarSesion(req, res) {
 
     if (!PATRON_CORREO.test(correo) || contrasena.length === 0) {
         return res.status(400).json({ mensaje: 'Escriba un correo válido y su contraseña' });
+    }
+    // Validación de longitud: se repite en el servidor por si alguien llama la API sin usar la app
+    if (correo.length > LONGITUD_MAXIMA_CORREO || contrasena.length > LONGITUD_MAXIMA_CONTRASENA) {
+        return res.status(400).json({ mensaje: 'El correo o la contraseña superan la longitud permitida' });
     }
 
     try {
