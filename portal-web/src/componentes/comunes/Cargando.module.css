@@ -1,0 +1,24 @@
+/* Estilos de Cargando */
+.contenedor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 32px;
+    color: var(--texto-secundario);
+}
+
+.circulo {
+    width: 28px;
+    height: 28px;
+    border: 4px solid var(--borde);
+    border-top-color: var(--azul-primario);
+    border-radius: 50%;
+    animation: girar 0.8s linear infinite;
+}
+
+@keyframes girar {
+    to {
+        transform: rotate(360deg);
+    }
+}

@@ -1,0 +1,42 @@
+/* Estilos de CampoTexto */
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 12px;
+}
+
+.etiqueta {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.entrada {
+    padding: 12px;
+    font-size: 1rem;
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    background: var(--blanco);
+    color: var(--texto-principal);
+}
+
+.entrada:focus {
+    border-color: var(--azul-primario);
+}
+
+.entradaError {
+    border-color: var(--rojo-error);
+}
+
+.ayuda {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    min-height: 1.2em;
+    font-size: 0.8rem;
+    color: var(--texto-secundario);
+}
+
+.error {
+    color: var(--rojo-error);
+}

@@ -1,0 +1,37 @@
+/* Estilos de PaginaDetalleNomina */
+.volver {
+    margin-bottom: 16px;
+}
+
+.tarjeta {
+    max-width: 560px;
+    padding: 24px 28px;
+    background: var(--blanco);
+    border-radius: var(--radio);
+    border-top: 6px solid var(--azul-primario);
+    box-shadow: var(--sombra);
+}
+
+.periodo {
+    font-size: 1.5rem;
+    color: var(--azul-oscuro);
+}
+
+.rango {
+    margin: 4px 0 16px;
+    color: var(--texto-secundario);
+}
+
+.valores {
+    margin: 0;
+}
+
+.nota {
+    margin: 16px 0 0;
+    padding: 12px;
+    font-size: 0.9rem;
+    color: var(--texto-secundario);
+    background: #FFF8E1;
+    border-left: 4px solid var(--amarillo-acento);
+    border-radius: 4px;
+}

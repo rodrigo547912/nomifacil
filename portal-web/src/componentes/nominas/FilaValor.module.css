@@ -1,0 +1,27 @@
+/* Estilos de FilaValor */
+.fila {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--borde);
+    font-size: 1.05rem;
+}
+
+.fila dd {
+    margin: 0;
+    font-weight: 600;
+}
+
+.deduccion dd {
+    color: var(--rojo-error);
+}
+
+.neto {
+    border-bottom: none;
+    font-size: 1.3rem;
+}
+
+.neto dd {
+    color: var(--verde-exito);
+    font-weight: 800;
+}

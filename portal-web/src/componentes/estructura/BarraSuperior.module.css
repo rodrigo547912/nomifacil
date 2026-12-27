@@ -1,0 +1,47 @@
+/* Estilos de BarraSuperior */
+.barra {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 24px;
+    background: var(--azul-primario);
+    color: var(--blanco);
+    box-shadow: var(--sombra);
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: var(--blanco);
+    color: var(--azul-primario);
+    font-weight: 800;
+    font-size: 1.2rem;
+}
+
+.nombre {
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.titulo {
+    flex: 1;
+    font-size: 1.15rem;
+    font-weight: 500;
+    padding-left: 16px;
+    border-left: 2px solid var(--amarillo-acento);
+}
+
+@media (max-width: 600px) {
+    .nombre {
+        display: none;
+    }
+}

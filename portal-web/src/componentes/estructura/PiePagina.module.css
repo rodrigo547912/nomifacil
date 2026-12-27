@@ -1,0 +1,9 @@
+/* Estilos de PiePagina */
+.pie {
+    padding: 16px;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--texto-secundario);
+    border-top: 1px solid var(--borde);
+    background: var(--blanco);
+}

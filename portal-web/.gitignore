@@ -1,0 +1,4 @@
+# Dependencias y compilación del portal web
+node_modules/
+dist/
+*.log

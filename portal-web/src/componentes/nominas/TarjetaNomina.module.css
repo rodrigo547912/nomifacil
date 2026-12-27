@@ -1,0 +1,44 @@
+/* Estilos de TarjetaNomina */
+.tarjeta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+    padding: 18px 20px;
+    border: none;
+    border-left: 6px solid var(--azul-primario);
+    border-radius: var(--radio);
+    background: var(--blanco);
+    box-shadow: var(--sombra);
+    text-align: left;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+}
+
+.tarjeta:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.periodo {
+    font-size: 1.1rem;
+}
+
+.rango {
+    margin: 4px 0 0;
+    color: var(--texto-secundario);
+    font-size: 0.9rem;
+}
+
+.neto {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    color: var(--texto-secundario);
+}
+
+.neto strong {
+    font-size: 1.25rem;
+    color: var(--verde-exito);
+}

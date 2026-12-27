@@ -1,0 +1,7 @@
+/* Estilos de PaginaMisNominas */
+.saludo {
+    margin: 0 0 16px;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--azul-oscuro);
+}

@@ -1,0 +1,16 @@
+/* Estilos de ListaNominas */
+.lista {
+    display: grid;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.vacio {
+    padding: 32px;
+    text-align: center;
+    color: var(--texto-secundario);
+    background: var(--blanco);
+    border-radius: var(--radio);
+}

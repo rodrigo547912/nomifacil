@@ -1,0 +1,25 @@
+/* Estilos de FormularioEmpleado */
+.formulario {
+    padding: 20px;
+    margin-bottom: 24px;
+    background: var(--blanco);
+    border-radius: var(--radio);
+    box-shadow: var(--sombra);
+}
+
+.titulo {
+    margin-bottom: 16px;
+    font-size: 1.1rem;
+    color: var(--azul-oscuro);
+}
+
+.rejilla {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    column-gap: 16px;
+}
+
+.botones {
+    display: flex;
+    gap: 12px;
+}

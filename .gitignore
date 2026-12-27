@@ -10,3 +10,12 @@ build/
 local.properties
 .idea/
 *.iml
+
+# Entregas del SENA (no van al repositorio)
+/*.zip
+/*.mp4
+/*.pdf
+/*.docx
+/enlace_repositorio.txt
+/capturas de la gia 7/
+/.github/

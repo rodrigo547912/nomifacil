@@ -1,0 +1,48 @@
+/* Estilos generales del portal: colores de identidad de NomiFácil (los mismos de la app Android) */
+/* Autor: Fausto Rodrigo López Oviedo */
+:root {
+    --azul-primario: #1565C0;
+    --azul-oscuro: #0D47A1;
+    --verde-exito: #2E7D32;
+    --amarillo-acento: #F9A825;
+    --rojo-error: #C62828;
+    --fondo: #EEF2F5;
+    --blanco: #FFFFFF;
+    --texto-principal: #212121;
+    --texto-secundario: #616161;
+    --borde: #CFD8DC;
+    --radio: 12px;
+    --sombra: 0 1px 3px rgba(0, 0, 0, 0.12);
+    font-family: Roboto, "Segoe UI", Arial, sans-serif;
+    color: var(--texto-principal);
+    background-color: var(--fondo);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+}
+
+h1, h2, h3 {
+    margin: 0;
+}
+
+/* Contorno visible al usar el teclado (accesibilidad WCAG 2.1) */
+:focus-visible {
+    outline: 3px solid var(--amarillo-acento);
+    outline-offset: 2px;
+}
+
+/* Texto solo para lectores de pantalla */
+.solo-lector {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}

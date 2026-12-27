@@ -1,0 +1,59 @@
+/* Estilos de TablaEmpleados */
+.contenedor {
+    overflow-x: auto;
+    background: var(--blanco);
+    border-radius: var(--radio);
+    box-shadow: var(--sombra);
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.tabla th {
+    padding: 12px;
+    text-align: left;
+    background: var(--azul-primario);
+    color: var(--blanco);
+    font-weight: 600;
+}
+
+.tabla td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--borde);
+}
+
+.tabla tbody tr:hover {
+    background: var(--fondo);
+}
+
+.acciones {
+    display: flex;
+    gap: 8px;
+}
+
+.acciones button {
+    padding: 6px 12px;
+    border-radius: 16px;
+    background: var(--blanco);
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.editar {
+    border: 1px solid var(--azul-primario);
+    color: var(--azul-primario);
+}
+
+.eliminar {
+    border: 1px solid var(--rojo-error);
+    color: var(--rojo-error);
+}
+
+.vacio {
+    padding: 24px;
+    text-align: center;
+    color: var(--texto-secundario);
+}

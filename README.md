@@ -4,6 +4,7 @@
 - GA7-220501096-AA2-EV01. Codificación de módulos del software (Java con JDBC y Node.js)
 - GA7-220501096-AA2-EV02. Módulos de software codificados y probados (web con Servlets y JSP)
 - GA7-220501096-AA3-EV01. Codificación de módulos stand-alone, web y móvil (app Android de consulta de nómina)
+- GA7-220501096-AA4-EV03. Componente front-end del proyecto formativo (portal web en React)
 
 **Aprendiz:** Fausto Rodrigo López Oviedo, Tecnología en Análisis y Desarrollo de Software (ADSO), SENA, ficha 3186703
 **Instructor:** Alexander Atehortúa Carvajal
@@ -13,6 +14,7 @@ NomiFácil es una aplicación para consultar la nómina. Su arquitectura tiene t
 En esta evidencia codifiqué el módulo de **empleados**, con insertar, consultar, actualizar y eliminar (CRUD), sobre la tabla `empleados` de la base `nomifacil`.
 En la EV02 llevé el mismo módulo a la web con **Servlets y JSP**, en la carpeta `modulo-empleados-web`.
 En la AA3-EV01 hice la **app Android** de consulta de nómina (carpeta `app-android`), conectada al servidor Node.js con inicio de sesión.
+En la AA4-EV03 hice el **portal web en React** (carpeta `portal-web`), que usa la misma API para consultar la nómina desde el computador y gestionar empleados.
 
 ## Estructura
 
@@ -22,7 +24,8 @@ nomifacil/
 ├── base-datos/
 │   ├── NomiFacil.sql                    (script de la base de datos, ya estaba en el repositorio)
 │   ├── datos_prueba_empleados.sql       (3 empleados de prueba)
-│   └── datos_prueba_nomina.sql          (usuarios, períodos y nóminas de prueba)
+│   ├── datos_prueba_nomina.sql          (usuarios, períodos y nóminas de prueba)
+│   └── datos_prueba_portal.sql          (usuario administrador del portal web)
 ├── modulo-empleados-java/               (módulo en Java con JDBC)
 │   ├── pom.xml
 │   └── src/main/
@@ -36,6 +39,7 @@ nomifacil/
 │       │   └── vista/MenuEmpleados.java (menú de consola)
 │       └── resources/db.properties      (datos de conexión)
 ├── modulo-empleados-web/                (módulo web con Servlets y JSP, EV02)
+├── portal-web/                          (portal web en React, AA4-EV03)
 └── servidor-node/                       (servidor Node.js + Express)
     ├── app.js
     ├── package.json
@@ -116,3 +120,7 @@ Abrir http://localhost:8080/nomifacil. El detalle está en `modulo-empleados-web
 ## Cómo ejecutar la app Android
 
 Ver `app-android/README.md`.
+
+## Cómo ejecutar el portal web (React)
+
+Ver `portal-web/README.md`.
